@@ -65,32 +65,22 @@ Clone the repo:
 git clone https://github.com/bistighosh16/mockmate-ai.git
 cd mockmate-ai
 
-text
-
 
 Create virtual environment:
 py -3.11 -m venv venv
 venv\Scripts\activate
 
-text
-
 
 Install dependencies:
 pip install -r requirements.txt
-
-text
 
 
 Create `.env` file:
 GROQ_API_KEY=your_groq_api_key_here
 
-text
-
 
 Run the app:
 streamlit run app.py
-
-text
 
 
 Open http://localhost:8501 in your browser! 🎉
@@ -109,8 +99,6 @@ mockmate-ai/
 ├── session.py # Session state management
 ├── voice_output.py # TTS via Web Speech API
 └── prompts.py # All prompt templates
-
-text
 
 
 ---
